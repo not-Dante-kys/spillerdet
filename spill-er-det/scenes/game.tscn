@@ -699,6 +699,9 @@ theme_override_font_sizes/font_size = 8
 text = "du samlet x 
 av 56 mynter"
 
+[node name="player" parent="game manager" unique_id=755525671 instance=ExtResource("1_uwrxv")]
+position = Vector2(-21, 4)
+
 [node name="TileMap" type="TileMap" parent="." unique_id=823322802]
 tile_set = SubResource("TileSet_pe21y")
 format = 2
@@ -713,7 +716,7 @@ position = Vector2(0, 184)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1916333109]
 shape = SubResource("WorldBoundaryShape2D_pe21y")
 
-[node name="player" parent="." unique_id=755525671 instance=ExtResource("1_uwrxv")]
+[node name="player" parent="." unique_id=825976375 instance=ExtResource("1_uwrxv")]
 position = Vector2(0, -1)
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=1173022064]
